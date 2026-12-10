@@ -1,4 +1,4 @@
-# Baccarat Rouge 540: Write the Home Recipe
+# baccarat-home-recipe-20261210
 
 First entry for the make.fun bounty: https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670
 
